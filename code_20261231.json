@@ -1,6 +1,6 @@
 {
   "latest": "4.0",
-  "apkUrl": "https://qwaspt.github.io/polo4.0.apk",
+  "apkUrl": "https://raw.githubusercontent.com/qwaspt/qwaspt.github.io/main/polo4.0.apk",
   "notes": "1. 新增更新检测\n2. 测试人偶无限血量\n3. 修复问题",
   "force": false
 }
